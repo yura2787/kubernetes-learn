@@ -1,0 +1,13 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-first-pod
+  namespace: work
+spec:
+  containers:
+    - name: nginx
+      image: nginx:1.27.5
+      ports:
+        - containerPort: 80
+  nodeName: cs3
