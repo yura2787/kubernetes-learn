@@ -12,6 +12,8 @@ secrets/
 *secret*.yaml
 !*secret*.example.yaml
 !*secret*.template.yaml
+# Learning examples in manifests/ use fake values only (admin / secretpassword)
+!manifests/*secret*.yaml
 .env
 .env.*
 !.env.example
